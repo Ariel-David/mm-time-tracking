@@ -1,0 +1,12 @@
+-- Optional seed: run after creating your first admin auth user in Supabase Dashboard.
+-- Replace the placeholders with your admin user's auth.users id and email.
+--
+-- INSERT INTO employees (user_id, email, full_name, phone, role, active)
+-- VALUES (
+--   'YOUR_AUTH_USER_UUID',
+--   'admin@example.com',
+--   'Admin User',
+--   '555-0100',
+--   'admin',
+--   true
+-- );
